@@ -13,14 +13,22 @@ Research topics for our project:
 
 ***
 ## Topic 2:
-### Problem Statment
-...
+* Home page: featured recipes, highly-rated users, cooking/health tip or trivia of the week 
+* Search: By diet, meal, cuisine, ingredient
+* Profile: User image, about me, collections/favorites, friends, photos, recipes/reviews
+* Recipe: Image, name, creator/user, tags, ingredients, instructions, reviews/ratings, similar recipes
+
+### Problem Statement
+The experience of recipe sharing networks is one that can be highly enjoyable and rewarding for all types of foodies in this world. However, for those foodies with specialized diets for reasons from religious to ethical to medical, they usually find themselves not as considered in those network spaces. For example, a typical “health” category such as on allrecipes.com might mention the commonly known diets  catering to “diabetes” or “gluten-free”. But there are numerous other health conditions and illnesses that also exist with particular requirements. Like people with ADHD are recommended to ensure adequate intakes of protein, zinc, and vitamin B. People taking a prescription for the blood-thinner Warfarin need to avoid vitamin K. If these specifications are already set in a database, then users would no longer have to painstakingly analyze recipes themselves with their health at risk.
+
 ### Target Audience
-...
+This application will be suitable for the user just scrambling to find a quick dish to prepare for a particular occasion as well as the user passionate about establishing genuine connections with other like-minded cooking-obsessors. Users of all ages, backgrounds, and skill levels will be welcomed and designed for, though those users with specialized diets will especially feel included. A specialized diet can mean any diet structured with restrictions, requirements, or guidelines. 
+
 ### Solution Proposal
-...
+This application will be designed specifically to focus on inclusion for these groups with specialized diets who are often marginalized by popular recipe sharing networks. There will be allowance for a vast number of possible diets ranging from religious to ethical to medical. With a nutritional tagging system in place, users will have the flexibility to combine different diet searches to be further tailored to their needs. By creating this application as a networking space that permits rating, reviewing, and friending features, those focused users will be able to actively engage with one another and become empowered by a unique sense of community. They will also be exposed to inspiration far beyond their local limits.
+
 ### Data Source
-...
+Recipe data for this application will be sourced from FOOD API by spoonacular.com. FOOD API possesses over 360,000 recipes along with their corresponding nutritional analysis. The API allows searches for recipes by ingredients, nutritional requirements, and UPC product lookup. Specific functionality potentially useful for this application are also classify a recipe’s cuisine, get ingredient substitutes, and retrieve food trivia and jokes. Storing data is not supported by this API so a local database will have to be implemented.
 
 ***
 ## Topic 3: Spotify Client App
