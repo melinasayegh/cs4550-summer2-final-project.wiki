@@ -2,14 +2,22 @@ Research topics for our project:
 
 ***
 ## Topic 1:
+* Home page: currently in-stock listings sold by FBA business
+* (Employee) My Jobs: currently assigned tasks, increase/decrease workload, task deadline, task material requirements, wage, total pay
+* Profile: user image, (employee) terms of contract, address, email, phone number, employer-subsidized-inventory stock
+* Admin: manage/CRUD users, assign jobs, send push notifications to update employer-subsidized-inventory to ensure no employee or contractor runs out of materials.
+
 ### Problem Statment
-...
+In 2018, more and more entrepreneurs are drawn towards Amazon FBA as a “get rich quick” or simply as a passive income source. Most people, unfortunately, find themselves at the back end of the search results, but those who find success often have difficulties managing their inventory, despite all of the important sales data being accessible through Amazon reports. Manufacturers need adequate lead time, production time, and shipping time, and Amazon processing time must be considered as well. Dropped inventory can result in thousands of dollars in lost sales in a short period of time. This platform will streamline FBA inventory management for small FBA businesses.
+
 ### Target Audience
-...
+The target audience for this platform is anyone running/involved in the operations of an FBA business. Specifically, this platform would be helpful to those running FBA businesses who find themselves having trouble with inventory management, or who have experienced dropped inventory and resulting in lost sales. 
+
 ### Solution Proposal
-...
+The application proposal will be to create a web app to add a few extra levels of safety and safeguard against inventory running out of stock. Firstly, this platform will allow a small business owner to interact with their contractors, manufacturers, or employees, and to facilitate the assignment of tasks to all relevant parties. Secondly, the platform will allow the contractors or manufacturers to respond that either the suggested deadline will be met, will need to be extended, or can be shortened. Finally, the platform will access Amazon MWS (Marketplace Web Service) API to create the most accurate sales data estimation model possible.
+
 ### Data Source
-...
+Amazon MWS provides sellers with an interesting asynchronous XML request API, which can be used to track anything from individual orders, to orders by ASIN, to remaining inventory, etc. All functionality and data provided by the Seller Central back-end can also be accessed through the Amazon MWS API endpoints, which ensures that the API and webapp provide all the same necessary functionality which is already present on the seller central platform.
 
 ***
 ## Topic 2:
