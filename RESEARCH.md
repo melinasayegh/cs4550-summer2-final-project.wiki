@@ -14,9 +14,9 @@ Research topics for our project:
 ***
 ## Topic 2:
 * Home page: featured recipes, highly-rated users, cooking/health tip or trivia of the week 
-* Search: By diet, meal, cuisine, ingredient
-* Profile: User image, about me, collections/favorites, friends, photos, recipes/reviews
-* Recipe: Image, name, creator/user, tags, ingredients, instructions, reviews/ratings, similar recipes
+* Search: by diet, meal, cuisine, ingredient
+* Profile: user image, about me, collections/favorites, friends, photos, recipes/reviews
+* Recipe: image, name, creator/user, tags, ingredients, instructions, reviews/ratings, similar recipes
 
 ### Problem Statement
 The experience of recipe sharing networks is one that can be highly enjoyable and rewarding for all types of foodies in this world. However, for those foodies with specialized diets for reasons from religious to ethical to medical, they usually find themselves not as considered in those network spaces. For example, a typical “health” category such as on allrecipes.com might mention the commonly known diets  catering to “diabetes” or “gluten-free”. But there are numerous other health conditions and illnesses that also exist with particular requirements. Like people with ADHD are recommended to ensure adequate intakes of protein, zinc, and vitamin B. People taking a prescription for the blood-thinner Warfarin need to avoid vitamin K. If these specifications are already set in a database, then users would no longer have to painstakingly analyze recipes themselves with their health at risk.
