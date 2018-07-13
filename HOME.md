@@ -1,8 +1,14 @@
+***
 # Welcome to the cs4550-summer2-final-project wiki!
-
+Here's our final project for CS 4550 Web Development - Summer 2
+***
 ## Team Members: 
 * Brenda Lau
-* Melina Sayegh
+* **Melina Sayegh** 
+I'm a rising 4th year Computer Science and Interaction Design student from Buffalo, NY. I've had two co-ops 
+so far, one as an iOS Developer at New York Life Insurance Labs in NYC and another here in Boston at a 
+startup doing UX Research.
+    
 * Yoni Smolyar
 
 
