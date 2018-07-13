@@ -3,7 +3,7 @@
 Here's our final project for CS 4550 Web Development - Summer 2
 ***
 ## Team Members: 
-* Brenda Lau
+* **Brenda Lau**
 I am a rising 3rd year Computer Science and Interaction Design student from Long Island, NY. I've had one co-op so far as a Graphic Designer for Sallie Mae in Newton, MA.
 * **Melina Sayegh** 
 I'm a rising 4th year Computer Science and Interaction Design student from Buffalo, NY. I've had two co-ops 
