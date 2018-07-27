@@ -8,9 +8,11 @@ Class(es) modeling additional user roles, if applicable based on team size and g
 <br>
 At least two class(es) modeling domain object(s). Actual number based on team size
 <br>At least one one to many relation: user to recipe when CRUD a recipe to their list of recipes; many reviews to one recipe
+<br>
 At least one many to many relation: user to recipe when favoriting a recipe (any user can favorite any recipe); 
+<br>
 At least one aggregation: 
-At least one composition: 
+<br>At least one composition: 
 At least one generalization: 
 At least one relation between users: user can add other user as friend
 At least one relation between domain objects: reviews of a recipe
