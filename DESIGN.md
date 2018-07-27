@@ -1,5 +1,5 @@
 # UML
-![](https://ibb.co/d0HSeT)
+![](http://oi64.tinypic.com/21e89q9.jpg)
 # Relationships
 **Class modeling user:** User
 <br>
