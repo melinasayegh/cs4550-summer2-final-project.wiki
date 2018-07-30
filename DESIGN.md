@@ -1,3 +1,6 @@
+# Topic: Nutritional/Specialized Recipe App
+Our application will be designed specifically to focus on inclusion for these groups with specialized diets who are often marginalized by popular recipe sharing networks. There will be allowance for a vast number of possible diets ranging from religious to ethical to medical. With a nutritional tagging system in place, users will have the flexibility to combine different diet searches to be further tailored to their needs.
+
 # UML
 ![](http://oi64.tinypic.com/21e89q9.jpg)
 # Relationships
