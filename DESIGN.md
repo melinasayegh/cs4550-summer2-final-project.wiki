@@ -5,7 +5,7 @@ Our application will be designed specifically to focus on inclusion for these gr
 ![](http://oi64.tinypic.com/21e89q9.jpg)
 
 # Sequence
-![](http://tinypic.com/r/k3qfl5/9_)
+![](http://i65.tinypic.com/k3qfl5.jpg)
 # Relationships
 **Class modeling user:** User
 <br>
