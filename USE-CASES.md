@@ -26,8 +26,9 @@ User related to another user through reviews. A **logged in** user can leave a r
 <br/> 
 Search for recipes through a Title of recipe
 1. User logs in
-1. From navigation bar, user types in a title of the recipe they are looking for
+1. From navigation bar, user types in the title of the recipe they are looking for -- type in "Brown Rice Bean Burrito Bowl"
 1. User clicks on the button to Search and is redirected to a page with rendered results.
+1. Click on the recipe to see it's details.
 <br/>
 
 ***
