@@ -5,7 +5,7 @@
 
 **User Role 1: alice/alice**
 <br/>
-details
+Ability to create recipes, view recipes, and search for a recipe.
 
 ***
 
@@ -29,5 +29,4 @@ details
 
 **User Role 5: admin/admin**
 <br/>
-details
-
+Ability to view recipes, search for a recipe, CRUD users, and CRUD recipes.
