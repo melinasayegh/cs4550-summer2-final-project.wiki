@@ -1,4 +1,5 @@
-We used MEAN stack for our web application. **The client app and server app are both uploaded to Heroku**.
+We used MEAN stack for our web application. 
+<br/> **The client app and server app are both uploaded to Heroku**.
 <br/> 
 <br/> CLIENT: https://community-cookings.herokuapp.com/ 
 <br/> SERVER: https://community-cookings-server.herokuapp.com/
