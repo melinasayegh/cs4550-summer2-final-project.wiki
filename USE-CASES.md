@@ -1,11 +1,12 @@
-Here are all of our use cases:
-If the user requires being logged in, please use the following credentials: 
-username: test
-password: password
+# Use Cases
 
-To log in as an admin:
-username: admin
-password: admin
+<br/>If the user requires being logged in, please use the following credentials: 
+<br/>username: test
+<br/>password: password
+<br/>
+<br/>To log in as an **Admin**:
+<br/>username: admin
+<br/>password: admin
 
 ***
 
@@ -23,7 +24,7 @@ User related to another user through reviews. A **logged in** user can leave a r
 
 **Use Case 2: Search**
 <br/> 
-Search for recipes through a type of recipe (ex: Vegan, Vegetarian, Diabetic)
+Search for recipes through a Title of recipe
 1. User logs in
 1. From navigation bar, user types in a title of the recipe they are looking for
 1. User clicks on the button to Search and is redirected to a page with rendered results.
@@ -109,9 +110,9 @@ A recipe also contains a list of Tags, which is our enumeration.
 Log in as admin. Users have a boolean value isAdmin, that allows them to view Admin page and CRUD users and recipes. If you log in with these credentials (**username: admin** & **password: admin**), then you will see a nav link "Admin". Please click the link and there are 2 buttons at the top of the page. Clicking User allows the admin to CRUD user objects. Clicking recipe allows an admin to CRUD recipe objects.
 <br/>
 
+
 ***
 
- 
 **Use Case 8: ADMIN Creates a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
@@ -122,12 +123,14 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 1. New user is created
 <br/> 
 
+
 **Use Case 9: ADMIN Lists all Users**
 1. Log in as Admin
 2. Click Admin on Nav bar
 3. Click User at the top of the screen
 4. A list of all users is rendered
 <br/> 
+
 
 **Use Case 10: ADMIN Updated a User**
 1. Log in as Admin
@@ -139,13 +142,18 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 1. User is updated
 <br/> 
 
+
 **Use Case 11: ADMIN Removes a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
 3. Click User at the top of the screen
 4. Click Delete on a list item of a user on the left side
 1. User is deleted
+<br/>
 
-**Admin Functionality - Same goes for Recipe!!**
+***
+
+
+# **Admin Functionality - Same goes for Recipe!!**
 You can follow the same admin use cases but instead click Recipe at the top of the page instead of User.
 <br/> 
