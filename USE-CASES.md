@@ -128,7 +128,7 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 **Use Case 9: ADMIN Lists all Users**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click Users at the top of the screen
+3. Click Users from the Nav links under the title Admin
 4. A list of all users is rendered
 <br/> 
 
@@ -136,7 +136,7 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 **Use Case 10: ADMIN Updated a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click Users at the top of the screen
+3. Click Users from the Nav links under the title Admin
 4. Click Edit User on a list item of a user on the left side
 4. Update any of the user fields on the right side that is now rendered with that user's information
 1. Click Update
@@ -147,9 +147,9 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 **Use Case 11: ADMIN Removes a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click Users at the top of the screen
+3. Click Users from the Nav links under the title Admin
 4. Click Edit User on a list item of a user on the left side
-1. Click Delete
+1. Click Delete User
 1. User is deleted
 <br/>
 
