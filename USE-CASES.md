@@ -27,7 +27,7 @@ User related to another user through reviews. A **logged in** user can leave a r
 Search for recipes through a Title of recipe
 1. User logs in
 1. From navigation bar, user types in the title of the recipe they are looking for -- type in "Brown Rice Bean Burrito Bowl"
-1. User clicks on the button to Search and is redirected to a page with rendered results.
+1. User clicks on the Search icon and is redirected to a page with rendered results.
 1. Click on the recipe to see it's details.
 <br/>
 
@@ -117,18 +117,18 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 **Use Case 8: ADMIN Creates a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click User at the top of the screen
-4. Click Create
+3. Click Users at the top of the screen
+4. Click Create New User
 4. Fill the fields that are rendered on the right side of the screen
-1. Click Submit
-1. New user is created
+1. Click Create
+1. New user is created and rendered at bottom of left list.
 <br/> 
 
 
 **Use Case 9: ADMIN Lists all Users**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click User at the top of the screen
+3. Click Users at the top of the screen
 4. A list of all users is rendered
 <br/> 
 
@@ -136,9 +136,9 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 **Use Case 10: ADMIN Updated a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click User at the top of the screen
-4. Click Edit on a list item of a user on the left side
-4. Update/Edit any of the user fields on the right side that is now rendered with that user's information
+3. Click Users at the top of the screen
+4. Click Edit User on a list item of a user on the left side
+4. Update any of the user fields on the right side that is now rendered with that user's information
 1. Click Update
 1. User is updated
 <br/> 
@@ -147,14 +147,16 @@ Log in as admin. Users have a boolean value isAdmin, that allows them to view Ad
 **Use Case 11: ADMIN Removes a User**
 1. Log in as Admin
 2. Click Admin on Nav bar
-3. Click User at the top of the screen
-4. Click Delete on a list item of a user on the left side
+3. Click Users at the top of the screen
+4. Click Edit User on a list item of a user on the left side
+1. Click Delete
 1. User is deleted
 <br/>
 
 ***
 
-
+More Use Cases!
 # **Admin Functionality - Same goes for Recipe!!**
-You can follow the same admin use cases but instead click Recipe at the top of the page instead of User.
+
+You can follow the same admin use cases but instead click Recipes at the top of the page instead of Users.
 <br/> 
