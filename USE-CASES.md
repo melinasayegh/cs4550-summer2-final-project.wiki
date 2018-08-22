@@ -20,13 +20,18 @@ User related to another user through reviews. A **logged in** user can leave a r
 1. User clicks Submit.
 <br/>
 
+ALSO, a user can friend another user.
+1. User logs in (you can use credentials - username: test, password: password)
+1. On home page, user clicks on any recipe.
+1. User clicks on the username of the creator of this recipe.
+1. User clicks Add Friend.
+1. The selected username is not shown on the Profile page under Friends.
+
 ***
 
 **Use Case 2: Search**
 <br/> 
-Search for recipes through a Title of recipe
-1. User logs in
-1. From navigation bar, user types in the title of the recipe they are looking for -- type in "Brown Rice Bean Burrito Bowl"
+1. From navigation bar, any user types in the title or keyword of the recipe they are looking for -- example, type in "cookie"
 1. User clicks on the Search icon and is redirected to a page with rendered results.
 1. Click on the recipe to see it's details.
 <br/>
@@ -36,10 +41,8 @@ Search for recipes through a Title of recipe
 
 **Use Case 3: Domain Object Details**
 <br/> 
-Clicking on a recipe routes to a page of that recipe's details. It shows the date of creation, updated, which user created it. It has a description and an image. It also has a list of directions and a list of ingredients.
-1. User clicks on any preview of a recipe
-1. User is able to view the details of the recipe
-1. If the user is the creator of that recipe, they are able to CRUD it
+Follow Case #2 steps... then
+1. Click on any recipe shown from the results to see it's details.
 
 <br/>
 
@@ -54,6 +57,8 @@ A user sees all of the recipes that they themselves have created on their profil
 1. User clicks My Recipes on left side bar
 1. User is able to see a collection of recipes (in preview mode) of that user's recipes
 1. User is able to click on a card to see the recipe's details and/or to Edit/Delete it
+
+If the user does not have the permission to create recipes... they then see their related domain objects that they've favorited under Favorites. They can also see a list of their friends.
 <br/>
 
 ***
@@ -61,13 +66,11 @@ A user sees all of the recipes that they themselves have created on their profil
 
 **Use Case 5: User to User Relation**
 <br/> 
-In the profile page, there is a side bar where you click My Recipes. Click on a recipe and you see all of it's details, including the reviews of this recipe. The reviews left there are how the logged in user views other users related to them -- users who have left their recipe a review.
+In the profile page, there is a side bar where you click Friends.
 1. User logs in
 1. User is navigated to profile page
-1. User clicks My Recipes on left side bar
-1. User is able to see a collection of recipes (in preview mode) of that user's recipes
-1. User is able to click on a card to see the recipe's details
-1. Scroll down to see reviews of their recipe left by Other Users
+1. User clicks Friends on left side bar
+1. User is able to see a list of their friends.
 <br/>
 
 ***
@@ -75,14 +78,14 @@ In the profile page, there is a side bar where you click My Recipes. Click on a 
 
 **Use Case 6: User Domain Object Relation**
 <br/> 
-A logged in user creates a recipe. 
+A logged in user favorites a recipe. 
 1. User logs in.
-1. User is navigated profile page.
-1. User clicks My Recipes in left side menu. 
-1. User clicks **Create a New Recipe**. 
-1. User fills in the fields.
-1. User clicks Create.
-1. The recipe is then rendered under My Recipes in Profile and also is rendered on the Home page for any user to see.
+1. User is navigated to the home page.
+1. User clicks Recipes on the nav bar. 
+1. User clicks on any recipe.
+1. User clicks on the heart icon to favorite it.
+1. User navigates to Profile page by clicking Profile on the nav bar.
+1. The favorited recipe is now shown under Favorites.
 <br/>
 
 ***
@@ -94,8 +97,6 @@ A recipe contains a list of reviews and a creator, which is a user object.
 <br/> 
 A user also contains a list of reviews, which are reviews that they've left on other people's recipes. The user object also contains a list of recipes, **myRecipes**, which are the recipes they have created.
 A review has both a user object, of the person who created the review, as well as a recipe, which is the recipe that contains this review.
-
-1. After creating a recipe, (described in the last use case) the User's new recipe is added to a list of recipes called My Recipes.
 
 Furthermore, a recipe is an object that contains a list of ingredients and a list of directions.
 
