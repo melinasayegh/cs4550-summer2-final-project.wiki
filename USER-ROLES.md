@@ -12,19 +12,27 @@ Can click to view details of any recipes and see their reviews.
 
 ***
 
-**User Role 1: alice/alice**
+**User Role 1: alice/alice** - Alice is a User, no special role, but logged in with a profile
 <br/>
-Ability to CRUD recipes that they've created. 
-Can view all recipes created by any user, can view any reviews. 
-Can CRUD reviews on another user's recipe. 
-Can search for any recipe using the nav bar search. 
-Has a list of favorite recipes saved on their profile page, and a list of friends as well.
+Alice can view all recipes created by any user and can view any reviews of these recipes. 
+She can create a review of a user's recipe. She can search for any recipe using the nav bar search. 
+
+Alice can "favorite" any recipe she sees on the home page or on a friend's page. On the profile page, she can click on Favorites to see a list of recipes she has liked. She can unfavorite any of these recipes as well.
+
+Alice can also add anyone as her "friend". When clicking on the name of the creator of a recipe (from the recipe page), Alice is shown that user's profile. There, she can add them as a friend.
+
+Alice can click on settings in the profile page to view her profile information. She can edit or delete her profile.
+
 
 ***
 
-**User Role 2: bob/bob**
+**User Role 2: bob/bob** - Bob is a chef, Special User
 <br/>
-**Not Required**
+Bob is a chef, and, therefore, he can create his own recipes. He can then edit or delete these recipes and any user can see them all.
+
+He can view all of the recipes he has created in the profile page under My Recipes. He can then click on any of them where he then sees the full recipe page and there are buttons to update and/or delete the recipe. No other user has access to edit his recipe.
+
+Bob can also do everything and anything else that Alice or an anonymous user can do.
 
 ***
 
@@ -43,3 +51,5 @@ Has a list of favorite recipes saved on their profile page, and a list of friend
 **User Role 5: admin/admin**
 <br/>
 Ability to view all recipes, search for a recipe, CRUD users, and CRUD recipes.
+When admin user logs in they are directed to the admin page. Only an admin user has Admin in the nav bar, and no other user can access the page. There is a nav bar with Recipes and Users where the Admin can CRUD both objects. Please see use cases for more information.
+Admin user can also do anything a chef or logged in user can do.
